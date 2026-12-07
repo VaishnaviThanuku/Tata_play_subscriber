@@ -1,0 +1,3 @@
+features,n_features,val_accuracy,val_f1_churn
+with leaky columns,18,0.983,0.961
+without leaky columns,16,0.823,0.514

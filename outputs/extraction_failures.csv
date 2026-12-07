@@ -1,0 +1,33 @@
+ticket_id,kind,first_reply,final_status,attempts
+T0014,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': 'TP00139', 'category': 'plan_change', 'urgency': 2, 'wants_refund': false}",valid,2
+T0015,"valid JSON, breaks schema: urgency = 7","{""subscriber_id"": ""TP00322"", ""category"": ""plan_change"", ""urgency"": 7, ""wants_refund"": false}",valid,2
+T0016,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": ""TP02074"", ""category"": ""Billing Issue"", ""urgency"": 4, ""wants_refund"": false}",valid,2
+T0018,not valid JSON: unreadable ticket,I am unable to extract anything from this ticket.,manual_review,3
+T0019,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": ""TP01529"", ""category"": ""Billing Issue"", ""urgency"": 4, ""wants_refund"": false}",valid,2
+T0031,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'billing', 'urgency': 2, 'wants_refund': true}",valid,2
+T0034,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": ""TP00916"", ""category"": ""Billing Issue"", ""urgency"": 2, ""wants_refund"": false}",valid,2
+T0035,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": null, ""category"": ""Billing Issue"", ""urgency"": 2, ""wants_refund"": true}",valid,2
+T0036,"valid JSON, breaks schema: urgency = 7","{""subscriber_id"": null, ""category"": ""signal"", ""urgency"": 7, ""wants_refund"": false}",valid,2
+T0044,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'plan_change', 'urgency': 2, 'wants_refund': false}",valid,2
+T0051,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'plan_change', 'urgency': 2, 'wants_refund': false}",valid,2
+T0054,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": null, ""category"": ""Billing Issue"", ""urgency"": 2, ""wants_refund"": true}",valid,2
+T0059,not valid JSON: unreadable ticket,I am unable to extract anything from this ticket.,manual_review,3
+T0060,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'plan_change', 'urgency': 2, 'wants_refund': false}",valid,2
+T0061,"valid JSON, breaks schema: urgency = 7","{""subscriber_id"": null, ""category"": ""signal"", ""urgency"": 7, ""wants_refund"": false}",valid,2
+T0069,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'signal', 'urgency': 5, 'wants_refund': false}",valid,2
+T0070,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'billing', 'urgency': 5, 'wants_refund': true}",valid,2
+T0071,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'billing', 'urgency': 5, 'wants_refund': true}",valid,2
+T0078,"valid JSON, breaks schema: urgency = 7","{""subscriber_id"": ""TP01460"", ""category"": ""billing"", ""urgency"": 7, ""wants_refund"": true}",valid,2
+T0091,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'billing', 'urgency': 2, 'wants_refund': true}",valid,2
+T0099,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'billing', 'urgency': 5, 'wants_refund': false}",valid,2
+T0100,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": ""TP01171"", ""category"": ""Billing Issue"", ""urgency"": 5, ""wants_refund"": false}",valid,2
+T0103,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": null, ""category"": ""Billing Issue"", ""urgency"": 4, ""wants_refund"": false}",valid,2
+T0104,not valid JSON: unreadable ticket,I am unable to extract anything from this ticket.,manual_review,3
+T0115,"valid JSON, breaks schema: urgency = 7","{""subscriber_id"": null, ""category"": ""cancellation"", ""urgency"": 7, ""wants_refund"": false}",valid,2
+T0116,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': null, 'category': 'billing', 'urgency': 5, 'wants_refund': false}",valid,2
+T0118,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": null, ""category"": ""Billing Issue"", ""urgency"": 2, ""wants_refund"": true}",valid,2
+T0124,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": ""TP01181"", ""category"": ""Billing Issue"", ""urgency"": 2, ""wants_refund"": false}",valid,2
+T0131,not valid JSON: wrapped in chatty prose,"Sure! Here is the extracted record: {'subscriber_id': 'TP01256', 'category': 'billing', 'urgency': 4, 'wants_refund': true}",valid,2
+T0137,"valid JSON, breaks schema: urgency = 7","{""subscriber_id"": ""TP00639"", ""category"": ""signal"", ""urgency"": 7, ""wants_refund"": false}",valid,2
+T0141,not valid JSON: unreadable ticket,I am unable to extract anything from this ticket.,manual_review,3
+T0144,"valid JSON, breaks schema: category = 'Billing Issue'","{""subscriber_id"": null, ""category"": ""Billing Issue"", ""urgency"": 4, ""wants_refund"": false}",valid,2

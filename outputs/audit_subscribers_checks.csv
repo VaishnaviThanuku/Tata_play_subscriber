@@ -1,0 +1,10 @@
+table,check,count
+subscribers,rows,2415
+subscribers,exact duplicate rows,15
+subscribers,distinct subscriber_id,2400
+subscribers,blank age,99
+subscribers,age values outside 10-100,6
+subscribers,blank payment_mode,116
+subscribers,distinct raw city spellings,22
+subscribers,distinct raw auto_renew spellings,6
+subscribers,blank next_cycle_recharge_inr,516

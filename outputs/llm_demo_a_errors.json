@@ -1,0 +1,12 @@
+{
+  "no_authorization_header": {
+    "status": 401,
+    "error": "LLM request failed with HTTP 401: unauthorised (missing or invalid key) - Missing or invalid Authorization header",
+    "posts": 1
+  },
+  "wrong_url": {
+    "status": 404,
+    "error": "LLM request failed with HTTP 404: wrong URL (not found) - Not Found",
+    "posts": 1
+  }
+}

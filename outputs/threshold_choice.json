@@ -1,0 +1,11 @@
+{
+  "random_forest": {
+    "threshold": 0.3,
+    "val_cost_inr": 53100
+  },
+  "logistic_regression": {
+    "threshold": 0.2,
+    "val_cost_inr": 56400
+  },
+  "selected_model": "random_forest"
+}

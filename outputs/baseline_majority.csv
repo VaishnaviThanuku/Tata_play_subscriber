@@ -1,0 +1,2 @@
+model,train_accuracy,val_accuracy,val_precision,val_recall,val_f1
+majority baseline (always 'stays'),0.786,0.785,0.0,0.0,0.0

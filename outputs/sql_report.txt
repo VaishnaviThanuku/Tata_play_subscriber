@@ -1,0 +1,33 @@
+data/tataplay.db row counts: subscribers 2,400, recharges 12,985, plans 6
+
+Q1 - Revenue by plan
+   plan_name  revenue_inr  avg_amount_inr  subscribers
+     Premium      1471199          860.35          339
+    Standard      1323622          492.60          559
+ Standard HD      1283471          645.61          407
+Premium Plus      1262398         1075.30          228
+       Basic       782554          326.61          493
+  Basic Lite       334329          224.83          298
+pandas groupby, Premium: revenue 1,471,199, average 860.35, subscribers 339 - same as SQL
+
+Q2 - Subscribers who never successfully recharged
+76 subscribers never successfully recharged; 68 of them have tenure_months = 0 (full list in outputs/sql_q2.csv)
+
+Q3 - Ranking within a city
+subscribers with RANK() = 1: Bengaluru 10, Chennai 10, Delhi 5, Hyderabad 5, Kolkata 2, Mumbai 6, Pune 4
+subscribers with ROW_NUMBER() = 1: Bengaluru 1, Chennai 1, Delhi 1, Hyderabad 1, Kolkata 1, Mumbai 1, Pune 1
+Kolkata, first four rows:
+   city subscriber_id  total  rank_no  dense_rank_no  row_no
+Kolkata       TP00074   6876        1              1       1
+Kolkata       TP00917   6876        1              1       2
+Kolkata       TP00143   6582        3              2       3
+Kolkata       TP01355   6582        3              2       4
+
+Q4 - Running total for subscriber TP00010
+recharge_id recharge_date  amount_inr  running_total_inr
+    R000053    2025-10-15         498                498
+    R000055    2025-12-15         498                996
+    R000056    2026-01-15         498               1494
+    R000057    2026-02-15         498               1992
+    R000058    2026-03-13         498               2490
+5 rows; running total ends at 2,490

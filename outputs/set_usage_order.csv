@@ -1,0 +1,8 @@
+step,task,training,validation,test
+1,Task 2 - split; leakage experiment,fit,score,held out
+2,"Task 3 - fit the preprocessor, report what it learned",fit,transform only,-
+3,"Task 4 - baseline, simple models, depth sweep",fit,score,-
+4,Task 5 - grid searches with 5-fold CV,fit and score (within folds),-,-
+5,"Task 6 - threshold per model, then model choice",fit,choose threshold and model,-
+6,"Task 6 - one evaluation, settings already fixed",-,-,score once
+7,"Task 7 - explain, save, reload, write test_scores.csv",fit,-,predict (same model as step 6)

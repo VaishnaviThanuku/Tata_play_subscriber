@@ -1,0 +1,7 @@
+table,check,count
+recharges,rows,13055
+recharges,exact duplicate rows,60
+recharges,distinct recharge_id,12995
+recharges,amount_inr values that are not plain numbers,366
+recharges,distinct raw status spellings,6
+recharges,rows whose subscriber_id does not exist in subscribers.csv,10

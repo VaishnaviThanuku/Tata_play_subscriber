@@ -1,0 +1,14 @@
+id,chunk,source
+cancellation_policy.txt#0,0,cancellation_policy.txt
+cancellation_policy.txt#1,1,cancellation_policy.txt
+plan_change_policy.txt#0,0,plan_change_policy.txt
+plan_change_policy.txt#1,1,plan_change_policy.txt
+plan_change_policy.txt#2,2,plan_change_policy.txt
+recharge_and_refund_policy.txt#0,0,recharge_and_refund_policy.txt
+recharge_and_refund_policy.txt#1,1,recharge_and_refund_policy.txt
+recharge_and_refund_policy.txt#2,2,recharge_and_refund_policy.txt
+retention_offers_policy.txt#0,0,retention_offers_policy.txt
+retention_offers_policy.txt#1,1,retention_offers_policy.txt
+retention_offers_policy.txt#2,2,retention_offers_policy.txt
+technical_support_policy.txt#0,0,technical_support_policy.txt
+technical_support_policy.txt#1,1,technical_support_policy.txt

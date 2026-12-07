@@ -1,0 +1,6 @@
+rule,changed
+Remove exact duplicate rows,60
+Remove rows whose subscriber_id does not exist in subscribers (TP09000-TP09009),10
+"status: lower-case (SUCCESS/Success -> success, FAILED -> failed)",5099
+"amount_inr: convert to a number; where conversion fails (e.g. 'INR 498'), rebuild it as the subscriber's monthly_recharge_inr",364
+recharge_date: parse as a date (format YYYY-MM-DD),12985

@@ -1,0 +1,14 @@
+source,chunk,start,length
+cancellation_policy.txt,0,0,400
+cancellation_policy.txt,1,340,324
+plan_change_policy.txt,0,0,400
+plan_change_policy.txt,1,340,400
+plan_change_policy.txt,2,680,72
+recharge_and_refund_policy.txt,0,0,400
+recharge_and_refund_policy.txt,1,340,400
+recharge_and_refund_policy.txt,2,680,291
+retention_offers_policy.txt,0,0,400
+retention_offers_policy.txt,1,340,400
+retention_offers_policy.txt,2,680,171
+technical_support_policy.txt,0,0,400
+technical_support_policy.txt,1,340,378

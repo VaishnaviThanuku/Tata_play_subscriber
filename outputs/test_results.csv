@@ -1,0 +1,5 @@
+policy,threshold,TN,FP,FN,TP,precision,recall,f1,cost_inr,cost_vs_no_action_pct
+random_forest (selected),0.3,310,67,29,74,0.525,0.718,0.607,54900,44.4
+logistic_regression,0.2,275,102,17,86,0.457,0.835,0.591,51000,41.3
+no action (offer nobody),,377,0,103,0,,0.0,,123600,100.0
+offer everybody,,0,377,0,103,,1.0,,113100,91.5

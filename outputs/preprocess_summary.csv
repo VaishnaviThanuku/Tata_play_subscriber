@@ -1,0 +1,7 @@
+item,value
+output columns,31
+numeric output columns,12
+one-hot output columns,19
+learned median age (imputer),38.0
+scaler mean tenure_months (training rows),22.65
+"full-data mean tenure_months (all 2,400 rows)",22.46

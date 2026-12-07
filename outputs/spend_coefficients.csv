@@ -1,0 +1,8 @@
+feature,LinearRegression,Ridge,Lasso
+monthly_recharge_inr,269.9019,269.8978,269.6
+tenure_months,0.0085,0.0084,0.0
+hours_watched_per_week,-5.1942,-5.182,-0.0
+hd_hours_per_week,33.8334,33.826,30.9803
+sports_hours_per_week,25.1601,25.1582,23.8672
+channels_watched,0.9812,0.981,0.0
+support_calls_90d,-1.026,-1.0259,-0.9309

@@ -1,0 +1,10 @@
+{
+  "logistic_regression": {
+    "C": 100
+  },
+  "random_forest": {
+    "max_depth": 8,
+    "max_features": 5,
+    "n_estimators": 100
+  }
+}

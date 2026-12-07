@@ -1,0 +1,5 @@
+rule,changed
+Remove exact duplicate rows,15
+"city: trim spaces, ignore case, map Bangalore->Bengaluru, Bombay->Mumbai, Madras->Chennai, Calcutta->Kolkata, New Delhi->Delhi, Hyd->Hyderabad",892
+auto_renew: map Y/yes -> Yes and N/no -> No,695
+age: set values outside 10-100 to missing,6

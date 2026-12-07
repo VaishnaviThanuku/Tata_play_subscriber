@@ -1,0 +1,5 @@
+segment_id,size,tenure_months,hours_watched_per_week,monthly_recharge_inr,churn_rate,segment_name,label,recommended_action
+0,593,23.583,7.077,301.325,0.224,Budget Light Viewers,,"Keep it cheap and relevant: suggest the best-value pack and remind them of content they already pay for, rather than upselling."
+1,543,34.162,22.239,559.727,0.134,Loyal Mid-Tier,,Grow the relationship: offer an HD or premium-pack upgrade trial and reward their long tenure.
+2,480,34.202,33.639,942.323,0.106,Premium Heavy Viewers,Premium,"Protect, do not discount: priority service, early access to new sports and HD content, and a named contact for any fault."
+3,784,6.316,14.851,513.508,0.328,At-Risk New Joiners,At-Risk,"Onboard early: a welcome check-in in the first three months, help setting up auto-renew, and fast resolution of first support calls."

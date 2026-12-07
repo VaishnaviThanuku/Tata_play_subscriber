@@ -1,0 +1,7 @@
+table,rows,columns,column,dtype,missing_count,missing_pct
+recharges,13055,6,recharge_id,object,0,0.0
+recharges,13055,6,subscriber_id,object,0,0.0
+recharges,13055,6,recharge_date,object,0,0.0
+recharges,13055,6,amount_inr,object,0,0.0
+recharges,13055,6,status,object,0,0.0
+recharges,13055,6,channel,object,0,0.0

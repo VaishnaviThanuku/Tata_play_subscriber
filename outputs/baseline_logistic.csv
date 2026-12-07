@@ -1,0 +1,2 @@
+model,train_accuracy,val_accuracy,val_precision,val_recall,val_f1
+LogisticRegression(max_iter=1000),0.833,0.833,0.646,0.495,0.56
